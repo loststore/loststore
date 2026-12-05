@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Order and customer details are written only by the Admin SDK webhook.
+    match /stripeOrders/{orderId} {
+      allow read, write: if false;
+    }
+  }
+}

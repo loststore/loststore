@@ -9,3 +9,9 @@ window.LOSTSTORE_FIREBASE_CONFIG = {
   appId: "1:975430280499:web:15ec393f0bbb055c37ca46",
   measurementId: "G-4JMNY68MK2"
 };
+
+// Set after deploying the Firebase checkout function; this is a public endpoint URL.
+window.LOSTSTORE_CHECKOUT_ENDPOINT = "https://europe-west1-loststore-70c05.cloudfunctions.net/createCheckoutSession";
+
+// Set to true only after Firebase Functions and the matching Stripe secrets are deployed.
+window.LOSTSTORE_CHECKOUT_READY = false;
