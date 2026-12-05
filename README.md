@@ -12,6 +12,7 @@ Open `index.html` in a browser. Product photography lives in `store-assets/produ
 - Shopping bag with a flat €5 worldwide shipping charge
 - Hosted Stripe Checkout for one-time payments, with server-authoritative EUR prices and Stripe Tax
 - 20 language choices with EUR-only pricing to match Checkout
+- Violet, black and white visual design with a persistent light/dark mode toggle
 - Responsive layout, animated winter effects, snowflake cursor, and motion-aware 3D interactions
 - Google sign-in and email/password account creation, sign-in, email verification, and password reset UI
 - Shipping, returns, privacy, and terms information
