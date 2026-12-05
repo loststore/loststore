@@ -12,12 +12,19 @@ Open `index.html` in a browser. Product photography lives in `store-assets/produ
 - Shopping bag with a €100 free-shipping threshold
 - 20 language choices and 25 currency choices
 - Responsive layout, animated winter effects, snowflake cursor, and motion-aware 3D interactions
-- Google account sign-in UI with Firebase Authentication integration
+- Google sign-in and email/password account creation, sign-in, email verification, and password reset UI
 - Shipping, returns, privacy, and terms information
 
 ## Before launch
 
-This is a front-end preview. Checkout is not connected. Google sign-in is prepared but remains inactive until Firebase is configured. In Firebase Console, create a project and web app, enable Google under Authentication providers, copy the web app values into firebase-config.js, then add the deployed site domain to Firebase's authorized domains. Add the seller's verified business details and confirm reference prices and delivery terms before launch. Never put OAuth client secrets or service-account keys in client-side files.
+This is a front-end preview. Checkout is not connected. Account sign-in remains inactive until the Firebase project is configured. In Firebase Console:
+
+1. Add a Firebase web app to the project.
+2. Under Authentication → Sign-in method, enable Google and Email/Password.
+3. Under Authentication → Settings → Authorized domains, add `loststore.github.io` (and any custom domain used by the store).
+4. Copy the web app's `apiKey`, `authDomain`, `projectId`, and `appId` into `firebase-config.js`.
+
+Google sign-in uses a popup flow for the GitHub Pages hosted site. Email/password accounts send a verification link after sign-up and offer password reset by email. Firebase configuration values in the web app are public; never put OAuth client secrets or service-account keys in client-side files. Add the seller's verified business details and confirm reference prices and delivery terms before launch.
 
 Contact: [loststorelt@gmail.com](mailto:loststorelt@gmail.com). Social profile URLs should be updated if the store uses different official account names.
 
