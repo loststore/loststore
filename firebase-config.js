@@ -1,9 +1,11 @@
 // Firebase web app settings are public client configuration, not private keys.
-// Replace empty values with Firebase Console > Project settings > Your apps values.
 // Never place a Google OAuth client secret or service-account key in this file.
 window.LOSTSTORE_FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  appId: ""
+  apiKey: "AIzaSyD97tCYXyt3OwW_cUK5svJpw25agOa5bRM",
+  authDomain: "loststore-70c05.firebaseapp.com",
+  projectId: "loststore-70c05",
+  storageBucket: "loststore-70c05.firebasestorage.app",
+  messagingSenderId: "975430280499",
+  appId: "1:975430280499:web:15ec393f0bbb055c37ca46",
+  measurementId: "G-4JMNY68MK2"
 };
