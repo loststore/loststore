@@ -11,14 +11,15 @@ Open `index.html` in a browser. Product photography lives in `store-assets/produ
 - Eight product families with colour variants and size selection
 - Shopping bag with a €100 free-shipping threshold
 - 20 language choices and 25 currency choices
-- Responsive layout, winter effects, and motion-aware 3D interactions
+- Responsive layout, animated winter effects, snowflake cursor, and motion-aware 3D interactions
+- Google account sign-in UI with Firebase Authentication integration
 - Shipping, returns, privacy, and terms information
 
 ## Before launch
 
-This is a front-end preview. Checkout and Google sign-in are not connected. Add the seller's verified business details, confirm reference prices and delivery terms, then connect a backend/auth provider and a payment provider using deployment environment settings. Do not put secret keys in `index.html`.
+This is a front-end preview. Checkout is not connected. Google sign-in is prepared but remains inactive until Firebase is configured. In Firebase Console, create a project and web app, enable Google under Authentication providers, copy the web app values into firebase-config.js, then add the deployed site domain to Firebase's authorized domains. Add the seller's verified business details and confirm reference prices and delivery terms before launch. Never put OAuth client secrets or service-account keys in client-side files.
 
-The social links and contact address in the preview are placeholders and must be replaced with verified LOSTSTORE.COM accounts and contact details.
+Contact: [loststorelt@gmail.com](mailto:loststorelt@gmail.com). Social profile URLs should be updated if the store uses different official account names.
 
 ## GitHub Pages
 
